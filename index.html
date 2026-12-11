@@ -1,0 +1,1673 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fotoalbum</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation / Album-Hülle -->
+  <div class="book-container">
+    <button id="prev-btn" class="nav-btn prev-btn" aria-label="Vorherige Seite">&#10094;</button>
+
+    <main class="album-viewport">
+
+      <!-- SEITE 1: TITELBLATT / ALBUM-COVER -->
+      <section class="album-page page-cover active" data-page="1">
+        <div class="cover-border">
+          <span class="cover-subtitle">1 Jahr schon</span>
+          <h1 class="cover-title">ZUSAMMEN</h1>
+
+          <!-- Eingelassenes Video -->
+          <div class="cover-video-frame">
+            <video autoplay loop muted playsinline>
+              <source src="img/Vid/Prag_photobooth.mp4" type="video/mp4">
+            </video>
+          </div>
+
+          <div class="cover-divider">✦</div>
+          <p class="cover-date">15. Dezember</p>
+        </div>
+      </section>
+
+      <!-- SEITE 2: KAPITELTRENNSEITE (CHAPTER BREAK) -->
+      <section class="album-page page-chapter" data-page="2">
+        <div class="page-texture"></div>
+        <div class="chapter-content">
+          <span class="chapter-number">KAPITEL I</span>
+          <div class="chapter-line"></div>
+          <h2 class="chapter-title">Anfang</h2>
+          <p class="chapter-desc">„Wo alles anfing.“</p>
+          <div class="chapter-badge">MEMORIES</div>
+        </div>
+        <span class="page-number">Kapitel I</span>
+      </section>
+
+      <!-- SEITE 3: FOTOSEITE KAPITEL 1 -->
+      <section class="album-page" data-page="3">
+        <div class="page-texture"></div>
+
+        <article class="polaroid tilt-left" 
+                 data-img="img/Photoalbum/first.jpg"
+                 data-caption="Jeux aux Plan d'eaux"
+                 data-back="Unser erstes Bild, mir egal ob du findest, dass du da schlimm aussiehst 😛">
+          <div class="tape tape-top-left"></div>
+          <img src="img/Photoalbum/first.jpg" alt="Erstes Bild">
+          <span class="polaroid-title">3.9.2025</span>
+        </article>
+
+        <article class="polaroid tilt-right" 
+                 data-img="img/Photoalbum/1.jpg"
+                 data-caption="Halloween"
+                 data-back="Und das Erste event, das Bild findest du doch viel besser nicht wahr 😂">
+          <div class="tape tape-top-right"></div>
+          <img src="img/Photoalbum/1.jpg" alt="Camp">
+          <span class="polaroid-title">5.10.2025</span>
+        </article>
+
+        <div class="sticker stamp" style="top: 28px; left: 45px;">🧭 Erste Schritte</div>
+        <div class="sticker emoji" style="top: 32px; right: 55px;">🥳</div>
+        <div class="sticker memo-note" style="bottom: 28px; left: 46%;">
+          <em>Das war nur der Anfang!</em>
+        </div>
+        <span class="page-number">Seite 3</span>
+      </section>
+
+      <!-- SEITE 4: KAPITELTRENNSEITE (CHAPTER BREAK) -->
+      <section class="album-page page-chapter" data-page="4">
+        <div class="page-texture"></div>
+        <div class="chapter-content">
+          <span class="chapter-number">KAPITEL II</span>
+          <div class="chapter-line"></div>
+          <h2 class="chapter-title">Party</h2>
+          <p class="chapter-desc">„Anfangs ging's rund“</p>
+          <div class="chapter-badge">WEI, WET, cremaillere & mehr</div>
+        </div>
+        <span class="page-number">Kapitel II</span>
+      </section>
+
+      <!-- SEITE MIT 3 BILDERN | Seite 5 -->
+      <section class="album-page page-triplet" data-page="5">
+        <div class="page-texture"></div>
+
+        <div class="triplet-col-left">
+          <article class="polaroid polaroid-lg tilt-left"
+                  data-img="img/Photoalbum/WEI_dehors.jpg"
+                  data-caption="WEI"
+                  data-back="Sehr viele errinerungen">
+            <div class="tape tape-top"></div>
+            <img src="img/Photoalbum/WEI_dehors.jpg" alt="WEI">
+            <span class="polaroid-title">8.11.2025</span>
+          </article>
+        </div>
+
+        <div class="triplet-col-right">
+          <article class="polaroid polaroid-sm tilt-right"
+                  data-img="img/Photoalbum/WEI_grp.jpg"
+                  data-caption="WEI"
+                  data-back="Was eine truppe">
+            <div class="tape tape-top-left"></div>
+            <img src="img/Photoalbum/WEI_grp.jpg" alt="groupe">
+            <span class="polaroid-title">7.11.2025</span>
+          </article>
+
+          <article class="polaroid polaroid-sm tilt-left"
+                  data-img="img/Photoalbum/WEI_Meteor.jpg"
+                  data-caption="Villa Meteor"
+                  data-back="was gibt's noch zu sagen...">
+            <div class="tape tape-top-right"></div>
+            <img src="img/Photoalbum/WEI_Meteor.jpg" alt="meteor">
+            <span class="polaroid-title">7.11.2025</span>
+          </article>
+        </div>
+
+        <div class="sticker stamp" style="bottom: 35px; left: 40px;">WEI</div>
+        <div class="sticker emoji" style="top: 25px; left: 46%;">🍻</div>
+        <div class="sticker memo-note" style="top: 30px; right: 35px;">
+          <em>lange Tage!</em>
+        </div>
+
+        <span class="page-number">Seite 5</span>
+      </section>
+
+      <!-- SEITE 6: FOTOSEITE KAPITEL 2 -->
+      <section class="album-page" data-page="6">
+        <div class="page-texture"></div>
+
+        <article class="polaroid tilt-left" 
+                 data-img="img/Photoalbum/Cremaillere.jpg"
+                 data-caption="Cremaillere"
+                 data-back="So rot wie dein t-shirt 😂">
+          <div class="tape tape-top-right"></div>
+          <img src="img/Photoalbum/Cremaillere.jpg" alt="cremaillere">
+          <span class="polaroid-title">22.11.2025</span>
+        </article>
+
+        <article class="polaroid tilt-right" 
+                 data-img="img/Photoalbum/Fasching.jpg"
+                 data-caption="Fasching"
+                 data-back="Fasching in Saarbrücken">
+          <div class="tape tape-top-left"></div>
+          <img src="img/Photoalbum/Fasching.jpg" alt="Fasching">
+          <span class="polaroid-title">20.2.2026</span>
+        </article>
+
+        <div class="sticker emoji" style="top: 35px; left: 55px;">🐧</div>
+        <div class="sticker stamp" style="bottom: 20px; right: 20px;">Fasching</div>
+        <span class="page-number">Seite 6</span>
+      </section>
+
+      <!-- SEITE 7: KAPITELTRENNSEITE (CHAPTER BREAK) -->
+      <section class="album-page page-chapter" data-page="7">
+        <div class="page-texture"></div>
+        <div class="chapter-content">
+          <span class="chapter-number">KAPITEL III</span>
+          <div class="chapter-line"></div>
+          <h2 class="chapter-title">Portugal</h2>
+          <p class="chapter-desc">„Power-Sightseeing in Lissabon, Sonnenuntergänge in Lagos und die letzte Bratwurst vor Amerika.“</p>
+          <div class="chapter-badge">Lissabon · Lagos · Faro — April 2026</div>
+        </div>
+        <span class="page-number">Kapitel III</span>
+      </section>
+
+      <!-- SEITE MIT 3 BILDERN | Seite 8-->
+      <section class="album-page page-triplet" data-page="8">
+        <div class="page-texture"></div>
+
+        <div class="triplet-col-left">
+          <article class="polaroid polaroid-lg tilt-right"
+                  data-img="img/Photoalbum/Lisboa.jpg"
+                  data-caption="Lisabon"
+                  data-back="Was ein Urlaub, und das war nur der erste Tag">
+            <div class="tape tape-top-left"></div>
+            <img src="img/Photoalbum/Lisboa.jpg" alt="Lisabon">
+            <span class="polaroid-title">1.4.2026</span>
+          </article>
+        </div>
+
+        <div class="triplet-col-right">
+          <article class="polaroid polaroid-sm tilt-left"
+                  data-img="img/Photoalbum/bleu(bike_bakery).jpg"
+                  data-caption="Bike bakery"
+                  data-back="'hahaha bike bakery'">
+            <div class="tape tape-top"></div>
+            <img src="img/Photoalbum/bleu(bike_bakery).jpg" alt="bakery">
+            <span class="polaroid-title">1.4.2026</span>
+          </article>
+
+          <article class="polaroid polaroid-sm tilt-left"
+                  data-img="img/Photoalbum/Vue_Lisboa.jpg"
+                  data-caption="Ausblick"
+                  data-back="Was ein Ausblick, Kurz geniesen und zurück zum power-sightseeing">
+            <div class="tape tape-top-right"></div>
+            <img src="img/Photoalbum/Vue_Lisboa.jpg" alt="vue">
+            <span class="polaroid-title">1.4.2026</span>
+          </article>
+        </div>
+
+        <div class="sticker stamp" style="top: 25px; right: 35px;">Portugal</div>
+        <div class="sticker emoji" style="top: 30px; left: 45%;">
+          <img src="https://flagcdn.com/pt.svg" width="22" alt="Flagge von Portugal" style="vertical-align: middle;" />
+        </div>
+        <div class="sticker memo-note" style="bottom: 30px; left: 35px;">
+          <em>LISBOA</em>
+        </div>
+
+        <span class="page-number">Seite 8</span>
+      </section>
+
+      <!-- SEITE 9: FOTOSEITE KAPITEL 3 -->
+      <section class="album-page page-triplet" data-page="9">
+        <div class="page-texture"></div>
+
+        <div class="triplet-col-left">
+          <article class="polaroid polaroid-lg tilt-left"
+                  data-img="img/Photoalbum/Grün.jpg"
+                  data-caption="Bus nach Lagos"
+                  data-back="Ab nach Lagos, Delphine angucken, die vorfreude liest sich auf unseren grünen gesichtern">
+            <div class="tape tape-top-right"></div>
+            <img src="img/Photoalbum/Grün.jpg" alt="Grün">
+            <span class="polaroid-title">2.4.2026</span>
+          </article>
+        </div>
+
+        <div class="triplet-col-right">
+          <article class="polaroid polaroid-sm tilt-right"
+                  data-img="img/Photoalbum/crique_lagos.jpg"
+                  data-caption="Bucht"
+                  data-back="Leider Keine Delphine, aber die höhlen und das meer waren trotzdem schön">
+            <div class="tape tape-top-left"></div>
+            <img src="img/Photoalbum/crique_lagos.jpg" alt="crique_lagos">
+            <span class="polaroid-title">2.4.2026</span>
+          </article>
+
+          <article class="polaroid polaroid-sm tilt-left"
+                  data-img="img/Photoalbum/coucher_soleil_PRT.jpg"
+                  data-caption="Strand"
+                  data-back="Aber am ende des tages gab es trotzdem voll den coolen sonnenuntergang">
+            <div class="tape tape-top"></div>
+            <img src="img/Photoalbum/coucher_soleil_PRT.jpg" alt="coucher_soleil_PRT">
+            <span class="polaroid-title">2.4.2026</span>
+          </article>
+        </div>
+
+        <div class="sticker emoji" style="bottom: 35px; left: 45px;">🐬</div>
+        <div class="sticker memo-note" style="bottom: 30px; right: 35px;">
+          <em>Lagos</em>
+        </div>
+        <span class="page-number">Seite 9</span>
+      </section>
+
+      <!-- SEITE MIT 3 BILDERN | Seite 10 -->
+      <section class="album-page page-triplet" data-page="10">
+        <div class="page-texture"></div>
+
+        <div class="triplet-col-right">
+          <article class="polaroid polaroid-sm tilt-left"
+                  data-img="img/Photoalbum/1_PRT.jpg"
+                  data-caption="Strand"
+                  data-back="'So jetzt musst du mich küssen'">
+            <div class="tape tape-top"></div>
+            <img src="img/Photoalbum/1_PRT.jpg" alt="calin 2">
+            <span class="polaroid-title">2.4.2026</span>
+          </article>
+
+          <article class="polaroid polaroid-sm tilt-left"
+                  data-img="img/Photoalbum/2_PRT.jpg"
+                  data-caption="Strand"
+                  data-back="Couple bilder waren wohl nötig">
+            <div class="tape tape-top-left"></div>
+            <img src="img/Photoalbum/2_PRT.jpg" alt="calin 1">
+            <span class="polaroid-title">2.4.2026</span>
+          </article>
+        </div>
+
+        <div class="triplet-col-left">
+          <article class="polaroid polaroid-lg tilt-right"
+                  data-img="img/Photoalbum/coucher_soleil_plage.jpg"
+                  data-caption="Strand"
+                  data-back="Am ende des tages konne man den sonnenuntergang echt geniesen">
+            <div class="tape tape-top-right"></div>
+            <img src="img/Photoalbum/coucher_soleil_plage.jpg" alt="coucher_soleil_plage">
+            <span class="polaroid-title">2.4.2026</span>
+          </article>
+        </div>
+
+        <div class="sticker stamp" style="top: 28px; right: 35px;">Sonnenuntergang</div>
+        <div class="sticker emoji" style="top: 28px; left: 45%;">🌅</div>
+        <div class="sticker memo-note" style="bottom: 28px; left: 35px;">
+          <em>Meer</em>
+        </div>
+
+        <span class="page-number">Seite 10</span>
+      </section>
+
+      <!-- SEITE MIT 3 BILDERN | Seite 11-->
+      <section class="album-page page-triplet" data-page="11">
+        <div class="page-texture"></div>
+
+        <div class="triplet-col-left">
+          <article class="polaroid polaroid-lg tilt-right"
+                  data-img="img/Photoalbum/PRT_rad.jpg"
+                  data-caption="Fahrrad"
+                  data-back="Kleiner, Kurzer ausflug zum östlichsten punkt Europa's ">
+            <div class="tape tape-top"></div>
+            <img src="img/Photoalbum/PRT_rad.jpg" alt="selfie velo">
+            <span class="polaroid-title">3.4.2026</span>
+          </article>
+        </div>
+
+        <div class="triplet-col-right">
+          <article class="polaroid polaroid-sm tilt-right"
+                  data-img="img/Photoalbum/Tour_vélo.jpg"
+                  data-caption="Ausflug"
+                  data-back="Ein paar schöne ausblicke konnte man schon geniesen">
+            <div class="tape tape-top-right"></div>
+            <img src="img/Photoalbum/Tour_vélo.jpg" alt="Vue vélo">
+            <span class="polaroid-title">3.4.2026</span>
+          </article>
+
+          <article class="polaroid polaroid-sm tilt-left"
+                  data-img="img/Photoalbum/ouest_Bratwurst.jpg"
+                  data-caption="Leuchtturm"
+                  data-back="Schön bei der letzten bratwurst vor amerika angekommen">
+            <div class="tape tape-top-left"></div>
+            <img src="img/Photoalbum/ouest_Bratwurst.jpg" alt="Point ouest">
+            <span class="polaroid-title">3.4.2026</span>
+          </article>
+        </div>
+
+        <div class="sticker stamp" style="bottom: 32px; left: 35px;">Radtour</div>
+        <div class="sticker emoji" style="top: 25px; left: 46%;">🚲</div>
+        <div class="sticker memo-note" style="top: 28px; right: 35px;">
+          <em>Bratwurst</em>
+        </div>
+
+        <span class="page-number">Seite 11</span>
+      </section>
+
+      <!-- SEITE MIT 3 BILDERN | Seite 12-->
+      <section class="album-page page-triplet" data-page="12">
+        <div class="page-texture"></div>
+
+        <div class="triplet-col-left">
+          <article class="polaroid polaroid-lg tilt-right"
+                  data-img="img/Photoalbum/Faro.jpg"
+                  data-caption="Faro"
+                  data-back="Letzter Portugal tag, Postkarten schreiben, und die zwei Briten machen uns das photo">
+            <div class="tape tape-top-left"></div>
+            <img src="img/Photoalbum/Faro.jpg" alt="Faro">
+            <span class="polaroid-title">4.4.2026</span>
+          </article>
+        </div>
+
+        <div class="triplet-col-right">
+          <article class="polaroid polaroid-sm tilt-right"
+                  data-img="img/Photoalbum/Lit_creme.jpg"
+                  data-caption="Zink"
+                  data-back="KO von der radtour, aber schön voll mit Zink.">
+            <div class="tape tape-top"></div>
+            <img src="img/Photoalbum/Lit_creme.jpg" alt="Zink">
+            <span class="polaroid-title">4.4.2026</span>
+          </article>
+
+          <article class="polaroid polaroid-sm tilt-left"
+                  data-img="img/Photoalbum/crique_prt.jpg"
+                  data-caption="Lagos"
+                  data-back="Vor dem gehen muss man nochmal die schönen Buchten geniesen">
+            <div class="tape tape-top-right"></div>
+            <img src="img/Photoalbum/crique_prt.jpg" alt="crique_prt">
+            <span class="polaroid-title">4.4.2026</span>
+          </article>
+        </div>
+
+        <div class="sticker stamp" style="top: 30px; left: 35px;">Lagos -> Faro</div>
+        <div class="sticker emoji" style="bottom: 32px; right: 35px;">😴</div>
+
+        <span class="page-number">Seite 12</span>
+      </section>
+      
+      <!-- SEITE 13: KAPITELTRENNSEITE (CHAPTER BREAK) -->
+      <section class="album-page page-chapter" data-page="13">
+        <div class="page-texture"></div>
+        <div class="chapter-content">
+          <span class="chapter-number">Zurück zu KAPITEL II</span>
+          <div class="chapter-line"></div>
+          <h2 class="chapter-title">Party</h2>
+          <p class="chapter-desc">„Nach dem Urlaub ist wohl vor der nächsten Party</p>
+          <div class="chapter-badge">WEI, WET, cremaillere & mehr</div>
+        </div>
+        <span class="page-number">Kapitel II</span>
+      </section>
+
+      <!-- SEITE MIT 3 BILDERN | Seite 14-->
+      <section class="album-page page-triplet" data-page="14">
+        <div class="page-texture"></div>
+
+        <div class="triplet-col-left">
+          <article class="polaroid polaroid-lg tilt-left"
+                  data-img="img/Photoalbum/WET_verre.jpg"
+                  data-caption="WET"
+                  data-back="Alles auser Glas">
+            <div class="tape tape-top-right"></div>
+            <img src="img/Photoalbum/WET_verre.jpg" alt="WEI">
+            <span class="polaroid-title">11.04.2026</span>
+          </article>
+        </div>
+
+        <div class="triplet-col-right">
+          <article class="polaroid polaroid-sm tilt-right"
+                  data-img="img/Photoalbum/WET_sofa.jpg"
+                  data-caption="WET"
+                  data-back="Kurze Pause">
+            <div class="tape tape-top-left"></div>
+            <img src="img/Photoalbum/WET_sofa.jpg" alt="groupe">
+            <span class="polaroid-title">11.04.2026</span>
+          </article>
+
+          <article class="polaroid polaroid-sm tilt-left"
+                  data-img="img/Photoalbum/WET_cirque.jpg"
+                  data-caption="WET"
+                  data-back="was ein zirkus">
+            <div class="tape tape-top"></div>
+            <img src="img/Photoalbum/WET_cirque.jpg" alt="cirque">
+            <span class="polaroid-title">11.04.2026</span>
+          </article>
+        </div>
+
+        <div class="sticker stamp" style="bottom: 32px; right: 35px;">WET</div>
+        <div class="sticker emoji" style="top: 28px; left: 40px;">🍻</div>
+
+        <span class="page-number">Seite 14</span>
+      </section>
+
+      <!-- SEITE 15: KAPITELTRENNSEITE (CHAPTER BREAK) -->
+      <section class="album-page page-chapter" data-page="15">
+        <div class="page-texture"></div>
+        <div class="chapter-content">
+          <span class="chapter-number">KAPITEL IV</span>
+          <div class="chapter-line"></div>
+          <h2 class="chapter-title">Belgien</h2>
+          <p class="chapter-desc">„Geführt vom Pro, vor allem in der Pita gasse“</p>
+          <div class="chapter-badge">und kennenlernen vom Vater</div>
+        </div>
+        <span class="page-number">Kapitel IV</span>
+      </section>
+
+      <!-- SEITE MIT 3 BILDERN | Seite 16-->
+      <section class="album-page page-triplet" data-page="16">
+        <div class="page-texture"></div>
+
+        <div class="triplet-col-right">
+          <article class="polaroid polaroid-sm tilt-right"
+                  data-img="img/Photoalbum/Brussel.jpg"
+                  data-caption="Brüssel"
+                  data-back="Das obligatorische selfie">
+            <div class="tape tape-top"></div>
+            <img src="img/Photoalbum/Brussel.jpg" alt="fam">
+            <span class="polaroid-title">25.04.2026</span>
+          </article>
+
+          <article class="polaroid polaroid-sm tilt-left"
+                  data-img="img/Photoalbum/Bruxelles_pere.jpg"
+                  data-caption="Brüssel"
+                  data-back="Das war ein Erlebniss">
+            <div class="tape tape-top-right"></div>
+            <img src="img/Photoalbum/Bruxelles_pere.jpg" alt="meteor">
+            <span class="polaroid-title">25.04.2026</span>
+          </article>
+        </div>
+
+        <div class="triplet-col-left">
+          <article class="polaroid polaroid-lg tilt-left"
+                  data-img="img/Photoalbum/Bruxelles.jpg"
+                  data-caption="Brüssel"
+                  data-back="Und ein schönes spiegelbild natürlich">
+            <div class="tape tape-top-left"></div>
+            <img src="img/Photoalbum/Bruxelles.jpg" alt="Beaux">
+            <span class="polaroid-title">25.04.2026</span>
+          </article>
+        </div>
+
+        <div class="sticker memo-note" style="bottom: 30px; right: 35px;">Brüssel</div>
+        <div class="sticker emoji" style="top: 28px; left: 46%;">
+          <img src="https://flagcdn.com/be.svg" width="22" alt="Flagge von Belgien" style="vertical-align: middle;" />
+        </div>
+
+        <span class="page-number">Seite 16</span>
+      </section>
+
+      <!-- SEITE 17: KAPITELTRENNSEITE (CHAPTER BREAK) -->
+      <section class="album-page page-chapter" data-page="17">
+        <div class="page-texture"></div>
+        <div class="chapter-content">
+          <span class="chapter-number">KAPITEL V</span>
+          <div class="chapter-line"></div>
+          <h2 class="chapter-title">Saarbrücken und Picknicks</h2>
+          <p class="chapter-desc">„Frühling im Park, gute Leute und das legendäre EDEKA-Shirt.“</p>
+          <div class="chapter-badge">Jetzt ist Lena an der reihe</div>
+        </div>
+        <span class="page-number">Kapitel V</span>
+      </section>
+
+      <!-- SEITE 18: FOTOSEITE KAPITEL 2 -->
+      <section class="album-page" data-page="18">
+        <div class="page-texture"></div>
+
+        <article class="polaroid tilt-left" 
+                 data-img="img/Photoalbum/Park_Lena.jpg"
+                 data-caption="Maiwanderung"
+                 data-back="Erst die maiwanderung, schön mit Lena">
+          <div class="tape tape-top-left"></div>
+          <img src="img/Photoalbum/Park_Lena.jpg" alt="Lena">
+          <span class="polaroid-title">1.6.2026</span>
+        </article>
+
+        <div class="sticker emoji" style="top: 45px; right: 80px;">🔥</div>
+        <span class="page-number">Seite 18</span>
+      </section>
+
+      <!-- SEITE MIT 3 BILDERN | Seite 19-->
+      <section class="album-page page-triplet" data-page="19">
+        <div class="page-texture"></div>
+
+        <div class="triplet-col-right">
+          <article class="polaroid polaroid-sm tilt-right"
+                  data-img="img/Photoalbum/picknick_1.jpg"
+                  data-caption="SB"
+                  data-back="Jetzt kommst du auch mal wieder zurück nach SB (:">
+            <div class="tape tape-top-left"></div>
+            <img src="img/Photoalbum/picknick_1.jpg" alt="picknick_1">
+            <span class="polaroid-title">09.06.2026</span>
+          </article>
+
+          <article class="polaroid polaroid-sm tilt-left"
+                  data-img="img/Photoalbum/Picknick_2.jpg"
+                  data-caption="SB"
+                  data-back="Mal mit der einen truppe mal mit ner anderen">
+            <div class="tape tape-top"></div>
+            <img src="img/Photoalbum/Picknick_2.jpg" alt="Picknick_2">
+            <span class="polaroid-title">12.06.2026</span>
+          </article>
+        </div>
+
+        <div class="triplet-col-left">
+          <article class="polaroid polaroid-lg tilt-left"
+                  data-img="img/Photoalbum/Picknick_fun.jpg"
+                  data-caption="SB"
+                  data-back="auch mal goofy unterwegs">
+            <div class="tape tape-top-right"></div>
+            <img src="img/Photoalbum/Picknick_fun.jpg" alt="fun">
+            <span class="polaroid-title">12.06.2026</span>
+          </article>
+        </div>
+
+        <div class="sticker memo-note" style="bottom: 30px; left: 35px;">Picknicks im Mai</div>
+        <span class="page-number">Seite 19</span>
+      </section>
+
+      <!-- SEITE 20: FOTOSEITE KAPITEL 2 -->
+      <section class="album-page" data-page="20">
+        <div class="page-texture"></div>
+
+        <article class="polaroid tilt-right" 
+                 data-img="img/Photoalbum/EDEKA.jpg"
+                 data-caption="EDEKA"
+                 data-back="Ende mai gab's auch die EDEKA action. Das t-shirt wurde natürlich gerne mitgenommen">
+          <div class="tape tape-top-right"></div>
+          <img src="img/Photoalbum/EDEKA.jpg" alt="EDEKA">
+          <span class="polaroid-title">27.6.2026</span>
+        </article>
+
+        <div class="sticker emoji" style="bottom: 50px; left: 85px;">🍕</div>
+        <span class="page-number">Seite 20</span>
+      </section>
+
+      <!-- SEITE 21: KAPITELTRENNSEITE (CHAPTER BREAK) -->
+      <section class="album-page page-chapter" data-page="21">
+        <div class="page-texture"></div>
+        <div class="chapter-content">
+          <span class="chapter-number">KAPITEL VI</span>
+          <div class="chapter-line"></div>
+          <h2 class="chapter-title">Saulxure sur moselotte</h2>
+          <p class="chapter-desc">„Vogesen-Luft, Triathlon-Vibes und die nächste Familienrunde.“</p>
+          <div class="chapter-badge">Mein erster Familienteil</div>
+        </div>
+        <span class="page-number">Kapitel VI</span>
+      </section>
+
+      <!-- SEITE 22: FOTOSEITE -->
+      <section class="album-page" data-page="22">
+        <div class="page-texture"></div>
+
+        <article class="polaroid tilt-left" 
+                 data-img="img/Photoalbum/Tri.jpg"
+                 data-caption="Saulxure sur moselotte"
+                 data-back="Das erste Treffen dieses mal mit meiner familie">
+          <div class="tape tape-top"></div>
+          <img src="img/Photoalbum/Tri.jpg" alt="TRI">
+          <span class="polaroid-title">07.07.2026</span>
+        </article>
+
+        <div class="sticker emoji" style="top: 50px; left: 85px;">🚴‍♀️</div>
+        <span class="page-number">Seite 22</span>
+      </section>
+
+      <!-- SEITE 23: KAPITELTRENNSEITE (CHAPTER BREAK) -->
+      <section class="album-page page-chapter" data-page="23">
+        <div class="page-texture"></div>
+        <div class="chapter-content">
+          <span class="chapter-number">KAPITEL VII</span>
+          <div class="chapter-line"></div>
+          <h2 class="chapter-title">NBG</h2>
+          <p class="chapter-desc">„Gratis Pizza, Karamellos Geburt und der erste gemeinsame Halbmarathon.“</p>
+          <div class="chapter-badge">Deine ganze familie + HM</div>
+        </div>
+        <span class="page-number">Kapitel VII</span>
+      </section>
+
+      <!-- SEITE MIT 3 BILDERN | Seite 24-->
+      <section class="album-page page-triplet" data-page="24">
+        <div class="page-texture"></div>
+
+        <div class="triplet-col-right">
+          <article class="polaroid polaroid-sm tilt-right"
+                  data-img="img/Photoalbum/NBG.jpg"
+                  data-caption="Nürnberg"
+                  data-back="Erster Viewpoint hier">
+            <div class="tape tape-top-right"></div>
+            <img src="img/Photoalbum/NBG.jpg" alt="NBG">
+            <span class="polaroid-title">12.06.2026</span>
+          </article>
+
+          <article class="polaroid polaroid-sm tilt-left"
+                  data-img="img/Photoalbum/Pizza_1.jpg"
+                  data-caption="NBG"
+                  data-back="Schnell noch gratis pizza gönnen">
+            <div class="tape tape-top-left"></div>
+            <img src="img/Photoalbum/Pizza_1.jpg" alt="Pizza">
+            <span class="polaroid-title">13.06.2026</span>
+          </article>
+        </div>
+
+        <div class="triplet-col-left">
+          <article class="polaroid polaroid-lg tilt-left"
+                  data-img="img/Photoalbum/caramello.jpg"
+                  data-caption="NBG"
+                  data-back="Und die 'Geburt' von karamello">
+            <div class="tape tape-top"></div>
+            <img src="img/Photoalbum/caramello.jpg" alt="caramello">
+            <span class="polaroid-title">12.06.2026</span>
+          </article>
+        </div>
+
+        <div class="sticker memo-note" style="top: 28px; right: 35px;">Pizza Party</div>
+        <span class="page-number">Seite 24</span>
+      </section>
+
+      <!-- SEITE 25: FOTOSEITE -->
+      <section class="album-page" data-page="25">
+        <div class="page-texture"></div>
+
+        <article class="polaroid tilt-left" 
+                 data-img="img/Photoalbum/HM_NBG.jpg"
+                 data-caption="Nürnberg"
+                 data-back="Und nen kleiner HM, premiere">
+          <div class="tape tape-top-left"></div>
+          <img src="img/Photoalbum/HM_NBG.jpg" alt="Run">
+          <span class="polaroid-title">14.06.2026</span>
+        </article>
+
+        <article class="polaroid tilt-right" 
+                 data-img="img/Photoalbum/Side_eye.jpg"
+                 data-caption="Nürnberg"
+                 data-back="...">
+          <div class="tape tape-top-right"></div>
+          <img src="img/Photoalbum/Side_eye.jpg" alt="Side_eye">
+          <span class="polaroid-title">13.06.2026</span>
+        </article>
+
+        <div class="sticker emoji" style="top: 32px; left: 46%;">🏃</div>
+        <span class="page-number">Seite 25</span>
+      </section>
+
+      <!-- SEITE 26: KAPITELTRENNSEITE (CHAPTER BREAK) -->
+      <section class="album-page page-chapter" data-page="26">
+        <div class="page-texture"></div>
+        <div class="chapter-content">
+          <span class="chapter-number">KAPITEL VIII</span>
+          <div class="chapter-line"></div>
+          <h2 class="chapter-title">Roadtrip</h2>
+          <p class="chapter-desc">„Drei Wochen, vier Länder, 1000 Treppen in der Hitze und kein einziges Wildpferd in Livno.“</p>
+          <div class="chapter-badge">Slowenien · Kroatien · Bosnien · Italien — August 2026</div>
+        </div>
+        <span class="page-number">Kapitel VIII</span>
+      </section>
+
+      <!-- SEITE 27: Bled -->
+      <section class="album-page" data-page="27">
+        <div class="page-texture"></div>
+
+        <article class="polaroid tilt-left" 
+                 data-img="img/Photoalbum/Bled.jpg"
+                 data-caption="Bled"
+                 data-back="Erster stop: Bled">
+          <div class="tape tape-top"></div>
+          <img src="img/Photoalbum/Bled.jpg" alt="Bled">
+          <span class="polaroid-title">3.8.2026</span>
+        </article>
+
+        <article class="polaroid tilt-right" 
+                 data-img="img/Photoalbum/Bled_2.jpg"
+                 data-caption="Bled"
+                 data-back="Auch hier natürlich schön selfies gefarmt">
+          <div class="tape tape-top-left"></div>
+          <img src="img/Photoalbum/Bled_2.jpg" alt="Bled">
+          <span class="polaroid-title">3.8.2026</span>
+        </article>
+
+        <div class="sticker emoji" style="bottom: 35px; left: 50px;">🚗</div>
+        <div class="sticker memo-note" style="top: 28px; right: 45px;">Bled</div>
+        <span class="page-number">Seite 27</span>
+      </section>
+
+      <!-- SEITE 28: Kranj -->
+      <section class="album-page" data-page="28">
+        <div class="page-texture"></div>
+
+        <article class="polaroid tilt-left" 
+                 data-img="img/Photoalbum/Kranj.jpg"
+                 data-caption="Kranj"
+                 data-back="Und nen schönen viewpoint mitgenommen">
+          <div class="tape tape-top-right"></div>
+          <img src="img/Photoalbum/Kranj.jpg" alt="kranj">
+          <span class="polaroid-title">4.8.2026</span>
+        </article>
+
+        <article class="polaroid tilt-right" 
+                 data-img="img/Photoalbum/Kranj_rue.jpg"
+                 data-caption="Kranj"
+                 data-back="und durch die strasen geschländert">
+          <div class="tape tape-top"></div>
+          <img src="img/Photoalbum/Kranj_rue.jpg" alt="Kranj_rue">
+          <span class="polaroid-title">4.8.2026</span>
+        </article>
+
+        <div class="sticker stamp" style="bottom: 35px; left: 50px;">Kranj</div>
+        <span class="page-number">Seite 28</span>
+      </section>
+
+      <!-- SEITE 29: Begunjscica -->
+      <section class="album-page page-triplet" data-page="29">
+        <div class="page-texture"></div>
+
+        <div class="triplet-col-left">
+          <article class="polaroid polaroid-lg tilt-left"
+                  data-img="img/Photoalbum/begunjscica_vue.jpg"
+                  data-caption="begunjscica"
+                  data-back="Eine 'kleine' 'einfache' wanderung">
+            <div class="tape tape-top-left"></div>
+            <img src="img/Photoalbum/begunjscica_vue.jpg" alt="vue">
+            <span class="polaroid-title">5.8.2026</span>
+          </article>
+        </div>
+
+        <div class="triplet-col-right">
+          <article class="polaroid polaroid-sm tilt-right"
+                  data-img="img/Photoalbum/begunjscica_mouton.jpg"
+                  data-caption="begunjscica"
+                  data-back="Schafe gab's ganz oben">
+            <div class="tape tape-top-right"></div>
+            <img src="img/Photoalbum/begunjscica_mouton.jpg" alt="mouton">
+            <span class="polaroid-title">5.8.2026</span>
+          </article>
+
+          <article class="polaroid polaroid-sm tilt-left"
+                  data-img="img/Photoalbum/Begunjscica_vache.jpg"
+                  data-caption="begunjscica"
+                  data-back="Kühe eher in der mitte">
+            <div class="tape tape-top"></div>
+            <img src="img/Photoalbum/Begunjscica_vache.jpg" alt="vache">
+            <span class="polaroid-title">5.8.2026</span>
+          </article>
+        </div>
+
+        <div class="sticker emoji" style="top: 30px; left: 46%;">🏔️</div>
+        <span class="page-number">Seite 29</span>
+      </section>
+
+      <!-- SEITE 30: begunjscica -->
+      <section class="album-page" data-page="30">
+        <div class="page-texture"></div>
+
+        <article class="polaroid tilt-left" 
+                 data-img="img/Photoalbum/herz.jpg"
+                 data-caption="begunjscica"
+                 data-back="Aber die couple bilder dürfen natürlich selbst da nicht fehlen">
+          <div class="tape tape-top-left"></div>
+          <img src="img/Photoalbum/herz.jpg" alt="herz">
+          <span class="polaroid-title">5.8.2026</span>
+        </article>
+
+        <article class="polaroid tilt-right" 
+                 data-img="img/Photoalbum/begunjscica_pétar.jpg"
+                 data-caption="begunjscica"
+                 data-back="auch wenn sie etwas weniger charmant ausfallen 😂">
+          <div class="tape tape-top-right"></div>
+          <img src="img/Photoalbum/begunjscica_pétar.jpg" alt="pétar">
+          <span class="polaroid-title">5.8.2026</span>
+        </article>
+
+        <div class="sticker stamp" style="top: 32px; right: 50px;">Begunjscica</div>
+        <span class="page-number">Seite 30</span>
+      </section>
+
+      <!-- SEITE 31: Ljubljana -->
+      <section class="album-page page-triplet" data-page="31">
+        <div class="page-texture"></div>
+
+        <div class="triplet-col-left">
+          <article class="polaroid polaroid-lg tilt-left"
+                  data-img="img/Photoalbum/ljubljana_beaux.jpg"
+                  data-caption="Ljubljana"
+                  data-back="Jetzt kommen wir zur city tour">
+            <div class="tape tape-top"></div>
+            <img src="img/Photoalbum/ljubljana_beaux.jpg" alt="vue">
+            <span class="polaroid-title">6.8.2026</span>
+          </article>
+        </div>
+
+        <div class="triplet-col-right">
+          <article class="polaroid polaroid-sm tilt-right"
+                  data-img="img/Photoalbum/Ljubljana.jpg"
+                  data-caption="Ljubljana"
+                  data-back="Nicht das erste mal für dich">
+            <div class="tape tape-top-left"></div>
+            <img src="img/Photoalbum/Ljubljana.jpg" alt="City">
+            <span class="polaroid-title">6.8.2026</span>
+          </article>
+
+          <article class="polaroid polaroid-sm tilt-left"
+                  data-img="img/Photoalbum/carbonara.jpg"
+                  data-caption="Ljubljana"
+                  data-back="Epic found">
+            <div class="tape tape-top-right"></div>
+            <img src="img/Photoalbum/carbonara.jpg" alt="T-shirt">
+            <span class="polaroid-title">6.8.2026</span>
+          </article>
+        </div>
+
+        <div class="sticker stamp" style="bottom: 32px; left: 40px;">Ljubljana</div>
+        <span class="page-number">Seite 31</span>
+      </section>
+
+      <!-- SEITE 32: Zagreb -->
+      <section class="album-page page-triplet" data-page="32">
+        <div class="page-texture"></div>
+
+        <div class="triplet-col-right">
+          <article class="polaroid polaroid-sm tilt-right"
+                  data-img="img/Photoalbum/Zagreb_danse.jpg"
+                  data-caption="Zagreb"
+                  data-back="Kurz davor noch ne kleine tanz stunde mitten im park">
+            <div class="tape tape-top-right"></div>
+            <img src="img/Photoalbum/Zagreb_danse.jpg" alt="City">
+            <span class="polaroid-title">7.8.2026</span>
+          </article>
+
+          <article class="polaroid polaroid-sm tilt-left"
+                  data-img="img/Photoalbum/Zagreb_vue.jpg"
+                  data-caption="Zagreb"
+                  data-back="schicke strase">
+            <div class="tape tape-top"></div>
+            <img src="img/Photoalbum/Zagreb_vue.jpg" alt="T-shirt">
+            <span class="polaroid-title">7.8.2026</span>
+          </article>
+        </div>
+
+        <div class="triplet-col-left">
+          <article class="polaroid polaroid-lg tilt-left"
+                  data-img="img/Photoalbum/pouce.jpg"
+                  data-caption="Zagreb"
+                  data-back="man musste deinem Dad gut antworten">
+            <div class="tape tape-top-left"></div>
+            <img src="img/Photoalbum/pouce.jpg" alt="pouce">
+            <span class="polaroid-title">7.8.2026</span>
+          </article>
+        </div>
+
+        <div class="sticker stamp" style="top: 30px; left: 40px;">Zagreb</div>
+        <div class="sticker emoji" style="bottom: 32px; right: 45px;">🕺</div>
+        <span class="page-number">Seite 32</span>
+      </section>
+
+      <!-- SEITE 33: Bosnien -->
+      <section class="album-page" data-page="33">
+        <div class="page-texture"></div>
+
+        <article class="polaroid tilt-left" 
+                 data-img="img/Photoalbum/Mrkonjic_Grad.jpg"
+                 data-caption="Mrkonjic Grad"
+                 data-back="Alle möglichen Bosnische Dörfer besichigt">
+          <div class="tape tape-top-right"></div>
+          <img src="img/Photoalbum/Mrkonjic_Grad.jpg" alt="Mrkonjic_Grad">
+          <span class="polaroid-title">9.8.2026</span>
+        </article>
+
+        <article class="polaroid tilt-right" 
+                 data-img="img/Photoalbum/Jajce.jpg"
+                 data-caption="Jajce"
+                 data-back="die berühmt berüchtigten Wasserfälle mitgenommen">
+          <div class="tape tape-top-left"></div>
+          <img src="img/Photoalbum/Jajce.jpg" alt="jajce">
+          <span class="polaroid-title">9.8.2026</span>
+        </article>
+
+        <div class="sticker stamp" style="top: 32px; left: 50px;">Jajce</div>
+        <div class="sticker emoji" style="top: 32px; right: 55px;">
+          <img src="https://flagcdn.com/ba.svg" width="22" alt="Flagge von Bosnien" style="vertical-align: middle;" />
+        </div>
+        <span class="page-number">Seite 33</span>
+      </section>
+
+      <!-- SEITE 34: Bosnien -->
+      <section class="album-page" data-page="34">
+        <div class="page-texture"></div>
+
+        <article class="polaroid tilt-right" 
+                 data-img="img/Photoalbum/bisous.jpg"
+                 data-caption="Sidnika"
+                 data-back="Den Sonnenuntergang vom Berg betrachten war echt premium">
+          <div class="tape tape-top"></div>
+          <img src="img/Photoalbum/bisous.jpg" alt="Sidnika">
+          <span class="polaroid-title">9.8.2026</span>
+        </article>
+
+        <article class="polaroid tilt-left" 
+                 data-img="img/Photoalbum/Wild_Horses.jpg"
+                 data-caption="Livno"
+                 data-back="Die wild horses von Livno mitgenommen... nur wollten die sich nicht zeigen">
+          <div class="tape tape-top-right"></div>
+          <img src="img/Photoalbum/Wild_Horses.jpg" alt="su">
+          <span class="polaroid-title">10.8.2026</span>
+        </article>
+
+        <div class="sticker stamp" style="bottom: 35px; right: 55px;">Bosnien</div>
+        <span class="page-number">Seite 34</span>
+      </section>
+
+      <!-- SEITE 35: Croatien -->
+      <section class="album-page page-triplet" data-page="35">
+        <div class="page-texture"></div>
+
+        <div class="triplet-col-left">
+          <article class="polaroid polaroid-lg tilt-left"
+                  data-img="img/Photoalbum/Split.jpg"
+                  data-caption="Split"
+                  data-back="Hier das Foto zu machen war ziemlich kompliziert">
+            <div class="tape tape-top-left"></div>
+            <img src="img/Photoalbum/Split.jpg" alt="Split">
+            <span class="polaroid-title">11.8.2026</span>
+          </article>
+        </div>
+
+        <div class="triplet-col-right">
+          <article class="polaroid polaroid-sm tilt-right"
+                  data-img="img/Photoalbum/Lovers_Bench.jpg"
+                  data-caption="Pirovac"
+                  data-back="Guter spot hier die Lovers Bench">
+            <div class="tape tape-top"></div>
+            <img src="img/Photoalbum/Lovers_Bench.jpg" alt="City">
+            <span class="polaroid-title">11.8.2026</span>
+          </article>
+
+          <article class="polaroid polaroid-sm tilt-left"
+                  data-img="img/Photoalbum/mer.jpg"
+                  data-caption="Pirovac"
+                  data-back="Tolles licht ne">
+            <div class="tape tape-top-right"></div>
+            <img src="img/Photoalbum/mer.jpg" alt="mer">
+            <span class="polaroid-title">11.8.2026</span>
+          </article>
+        </div>
+
+        <div class="sticker stamp" style="top: 30px; left: 40px;">Kroatien</div>
+        <div class="sticker emoji" style="top: 30px; right: 45px;">
+          <img src="https://flagcdn.com/hr.svg" width="22" alt="Flagge von Kroatien" style="vertical-align: middle;" />
+        </div>
+        <span class="page-number">Seite 35</span>
+      </section>
+
+      <!-- SEITE 36: Plitvic -->
+      <section class="album-page page-triplet" data-page="36">
+        <div class="page-texture"></div>
+
+        <div class="triplet-col-right">
+          <article class="polaroid polaroid-sm tilt-right"
+                  data-img="img/Photoalbum/plitvic_bleu.jpg"
+                  data-caption="Plitvic"
+                  data-back="Kleine wanderung durch den Nationalpark, Wir haben nicht den 'Zug' genommen">
+            <div class="tape tape-top-left"></div>
+            <img src="img/Photoalbum/plitvic_bleu.jpg" alt="See">
+            <span class="polaroid-title">12.8.2026</span>
+          </article>
+
+          <article class="polaroid polaroid-sm tilt-left"
+                  data-img="img/Photoalbum/plitvic_cascade.jpg"
+                  data-caption="Plitvic"
+                  data-back="Fetter wasserfall">
+            <div class="tape tape-top-right"></div>
+            <img src="img/Photoalbum/plitvic_cascade.jpg" alt="cascade">
+            <span class="polaroid-title">12.8.2026</span>
+          </article>
+        </div>
+
+        <div class="triplet-col-left">
+          <article class="polaroid polaroid-lg tilt-left"
+                  data-img="img/Photoalbum/rastoke.jpg"
+                  data-caption="Rastoke"
+                  data-back="Rast in Rastoke hahaha">
+            <div class="tape tape-top"></div>
+            <img src="img/Photoalbum/rastoke.jpg" alt="rastoke">
+            <span class="polaroid-title">13.8.2026</span>
+          </article>
+        </div>
+
+        <div class="sticker stamp" style="bottom: 32px; left: 40px;">Wasser</div>
+        <div class="sticker emoji" style="top: 28px; left: 46%;">🏞️</div>
+        <span class="page-number">Seite 36</span>
+      </section>
+
+      <!-- SEITE 37: Rijeka so -->
+      <section class="album-page" data-page="37">
+        <div class="page-texture"></div>
+
+        <article class="polaroid tilt-right" 
+                 data-img="img/Photoalbum/Rijeka.jpg"
+                 data-caption="Rijeka"
+                 data-back="immer schön die viewpoints suchen, selbst wenn man unter 40 grad 1000 treppen nehmen muss">
+          <div class="tape tape-top-left"></div>
+          <img src="img/Photoalbum/Rijeka.jpg" alt="Rijeka">
+          <span class="polaroid-title">13.8.2026</span>
+        </article>
+
+        <article class="polaroid tilt-left" 
+                 data-img="img/Photoalbum/fernrohr.jpg"
+                 data-caption="Rijeka"
+                 data-back="Crazy sticker, oder fotospot oder wie auch immer">
+          <div class="tape tape-top-right"></div>
+          <img src="img/Photoalbum/fernrohr.jpg" alt="fernrohr">
+          <span class="polaroid-title">13.8.2026</span>
+        </article>
+
+        <div class="sticker stamp" style="bottom: 35px; right: 55px;">Rijeka</div>
+        <span class="page-number">Seite 37</span>
+      </section>
+
+      <!-- SEITE 38: Rijeka persöhnlich -->
+      <section class="album-page page-triplet" data-page="38">
+        <div class="page-texture"></div>
+
+        <div class="triplet-col-left">
+          <article class="polaroid polaroid-lg tilt-left"
+                  data-img="img/Photoalbum/selfie_1.jpg"
+                  data-caption="Rijeka"
+                  data-back="Ein ordentliches und obligatorisches selfie">
+            <div class="tape tape-top-right"></div>
+            <img src="img/Photoalbum/selfie_1.jpg" alt="selfie">
+            <span class="polaroid-title">13.8.2026</span>
+          </article>
+        </div>
+
+        <div class="triplet-col-right">
+          <article class="polaroid polaroid-sm tilt-right"
+                  data-img="img/Photoalbum/selfie_2.jpg"
+                  data-caption="Rijeka"
+                  data-back="Guter spot für nen photoshoot anscheinend. ich durfte mir sogar mein bisou abholen">
+            <div class="tape tape-top"></div>
+            <img src="img/Photoalbum/selfie_2.jpg" alt="selfie">
+            <span class="polaroid-title">13.8.2026</span>
+          </article>
+
+          <article class="polaroid polaroid-sm tilt-left"
+                  data-img="img/Photoalbum/selfie_3.jpg"
+                  data-caption="Rijeka"
+                  data-back="selbst wenn ich danach anscheinend etwas arm dran war...">
+            <div class="tape tape-top-left"></div>
+            <img src="img/Photoalbum/selfie_3.jpg" alt="selfie">
+            <span class="polaroid-title">13.8.2026</span>
+          </article>
+        </div>
+
+        <div class="sticker stamp" style="top: 30px; left: 40px;">Rijeka</div>
+        <div class="sticker emoji" style="bottom: 32px; right: 40px;">📷</div>
+        <span class="page-number">Seite 38</span>
+      </section>
+
+      <!-- SEITE 39: istrien -->
+      <section class="album-page" data-page="39">
+        <div class="page-texture"></div>
+
+        <article class="polaroid tilt-right" 
+                 data-img="img/Photoalbum/Check_in.jpg"
+                 data-caption="istrien"
+                 data-back="Es gibt kein ende vom check-in alles easy (na klar wars hübsch dort aber gut)">
+          <div class="tape tape-top-left"></div>
+          <img src="img/Photoalbum/Check_in.jpg" alt="Check_in">
+          <span class="polaroid-title">13.8.2026</span>
+        </article>
+
+        <div class="sticker memo-note" style="bottom: 45px; right: 75px;">Check-in</div>
+        <span class="page-number">Seite 39</span>
+      </section>
+
+      <!-- SEITE 40: Rovinj -->
+      <section class="album-page page-triplet" data-page="40">
+        <div class="page-texture"></div>
+
+        <div class="triplet-col-left">
+          <article class="polaroid polaroid-lg tilt-left"
+                  data-img="img/Photoalbum/Rovinj_port.jpg"
+                  data-caption="Rovinj"
+                  data-back="hier standen wir auch lange für alles, foto, selfie,...">
+            <div class="tape tape-top"></div>
+            <img src="img/Photoalbum/Rovinj_port.jpg" alt="port">
+            <span class="polaroid-title">14.8.2026</span>
+          </article>
+        </div>
+
+        <div class="triplet-col-right">
+          <article class="polaroid polaroid-sm tilt-right"
+                  data-img="img/Photoalbum/rovinj_pirat.jpg"
+                  data-caption="Rovinj"
+                  data-back="Was ein schiff, und was ein charmantes dorf">
+            <div class="tape tape-top-right"></div>
+            <img src="img/Photoalbum/rovinj_pirat.jpg" alt="pirat">
+            <span class="polaroid-title">14.8.2026</span>
+          </article>
+
+          <article class="polaroid polaroid-sm tilt-left"
+                  data-img="img/Photoalbum/Strase.jpg"
+                  data-caption="Rovinj"
+                  data-back="Deutsche gibt's überall und alle paare haben das selbe problem :)">
+            <div class="tape tape-top-left"></div>
+            <img src="img/Photoalbum/Strase.jpg" alt="Strase">
+            <span class="polaroid-title">14.8.2026</span>
+          </article>
+        </div>
+
+        <div class="sticker stamp" style="top: 30px; right: 40px;">Rovinj</div>
+        <div class="sticker emoji" style="bottom: 32px; left: 45px;">🍨</div>
+        <span class="page-number">Seite 40</span>
+      </section>
+
+      <!-- SEITE 41: Rovinj / Italien -->
+      <section class="album-page page-triplet" data-page="41">
+        <div class="page-texture"></div>
+
+        <div class="triplet-col-left">
+          <article class="polaroid polaroid-lg tilt-left"
+                  data-img="img/Photoalbum/BG.jpg"
+                  data-caption="San Vito al Tagliamento"
+                  data-back="Schick das all you can eat auseinandernehmen, liebe geht schlieslich durch den Magen">
+            <div class="tape tape-top-left"></div>
+            <img src="img/Photoalbum/BG.jpg" alt="BG">
+            <span class="polaroid-title">16.8.2026</span>
+          </article>
+        </div>
+
+        <div class="triplet-col-right">
+          <article class="polaroid polaroid-sm tilt-right"
+                  data-img="img/Photoalbum/Udine.jpg"
+                  data-caption="Udine"
+                  data-back="Auch Udine wird besichtigt">
+            <div class="tape tape-top"></div>
+            <img src="img/Photoalbum/Udine.jpg" alt="Udine">
+            <span class="polaroid-title">15.8.2026</span>
+          </article>
+
+          <article class="polaroid polaroid-sm tilt-left"
+                  data-img="img/Photoalbum/Exaspere.jpg"
+                  data-caption="Udine"
+                  data-back="Am ende des Road trip's und am ende meines Lebens">
+            <div class="tape tape-top-right"></div>
+            <img src="img/Photoalbum/Exaspere.jpg" alt="Strase">
+            <span class="polaroid-title">14.8.2026</span>
+          </article>
+        </div>
+
+        <div class="sticker stamp" style="bottom: 32px; left: 40px;">Italy</div>
+        <div class="sticker emoji" style="bottom: 30px; right: 45px;">
+          <img src="https://flagcdn.com/it.svg" width="22" alt="Flagge von Italien" style="vertical-align: middle;" />
+        </div>
+        <span class="page-number">Seite 41</span>
+      </section>
+
+      <section class="album-page page-chapter" data-page="42">
+        <div class="page-texture"></div>
+        <div class="chapter-content">
+          <span class="chapter-number">KAPITEL IX</span>
+          <div class="chapter-line"></div>
+          <h2 class="chapter-title">Semaine D'inté</h2>
+          <p class="chapter-desc">„Ein Jahr kennen wir uns schon – und es wird kein bisschen ruhiger.“</p>
+          <div class="chapter-badge">Weiter geht's</div>
+        </div>
+        <span class="page-number">Kapitel IX</span>
+      </section>
+
+      <!-- SEITE 43: Semaine d'inte -->
+      <section class="album-page" data-page="43">
+        <div class="page-texture"></div>
+
+        <article class="polaroid tilt-right" 
+                 data-img="img/Photoalbum/Ventriglisse.jpg"
+                 data-caption="Metz"
+                 data-back="Ventriglisse">
+          <div class="tape tape-top-left"></div>
+          <img src="img/Photoalbum/Ventriglisse.jpg" alt="Ventriglisse">
+          <span class="polaroid-title">2.9.2026</span>
+        </article>
+
+        <article class="polaroid tilt-left" 
+                 data-img="img/Photoalbum/rouge_blanc.jpg"
+                 data-caption="Metz"
+                 data-back="und schick beim Tapage nocturne">
+          <div class="tape tape-top-right"></div>
+          <img src="img/Photoalbum/rouge_blanc.jpg" alt="su">
+          <span class="polaroid-title">3.9.2026</span>
+        </article>
+
+        <div class="sticker memo-note" style="top: 32px; right: 50px;">Semaine d'inté</div>
+        <div class="sticker emoji" style="bottom: 35px; left: 55px;">💃</div>
+
+        <span class="page-number">Seite 43</span>
+      </section>
+
+      <section class="album-page page-chapter" data-page="44">
+        <div class="page-texture"></div>
+        <div class="chapter-content">
+          <span class="chapter-number">KAPITEL X</span>
+          <div class="chapter-line"></div>
+          <h2 class="chapter-title">Riga</h2>
+          <p class="chapter-desc">„Pferde führen, Wasser schleppen und endlich auch mein Haus zeigen.“</p>
+          <div class="chapter-badge">Riga · Mežāres · Piirsalu — September 2026</div>
+        </div>
+        <span class="page-number">Kapitel X</span>
+      </section>
+
+      <!-- SEITE 45: Riga -->
+      <section class="album-page" data-page="45">
+        <div class="page-texture"></div>
+
+        <article class="polaroid tilt-right" 
+                 data-img="img/Photoalbum/Riga.jpg"
+                 data-caption="Riga"
+                 data-back="Toller touri fotospot">
+          <div class="tape tape-top"></div>
+          <img src="img/Photoalbum/Riga.jpg" alt="Riga">
+          <span class="polaroid-title">17.9.2026</span>
+        </article>
+
+        <article class="polaroid tilt-left" 
+                 data-img="img/Photoalbum/Holympe.jpg"
+                 data-caption="Riga"
+                 data-back="Chillig mit den Pferden Unterwegs">
+          <div class="tape tape-top-left"></div>
+          <img src="img/Photoalbum/Holympe.jpg" alt="Holympe">
+          <span class="polaroid-title">21.9.2026</span>
+        </article>
+
+        <div class="sticker memo-note" style="top: 32px; left: 50px;">Riga</div>
+        <div class="sticker emoji" style="bottom: 35px; right: 55px;">
+          <img src="https://flagcdn.com/lv.svg" width="22" alt="Flagge von Lettland" style="vertical-align: middle;" />
+        </div>
+
+        <span class="page-number">Seite 45</span>
+      </section>
+
+      <!-- SEITE 46: Reiten -->
+      <section class="album-page page-triplet" data-page="46">
+        <div class="page-texture"></div>
+
+        <div class="triplet-col-left">
+          <article class="polaroid polaroid-lg tilt-left"
+                  data-img="img/Photoalbum/Riga_Reiten.jpg"
+                  data-caption="Mezares"
+                  data-back="Eine reit stunde neiiinnn">
+            <div class="tape tape-top-right"></div>
+            <img src="img/Photoalbum/Riga_Reiten.jpg" alt="Reiten">
+            <span class="polaroid-title">22.9.2026</span>
+          </article>
+        </div>
+
+        <div class="triplet-col-right">
+          <article class="polaroid polaroid-sm tilt-right"
+                  data-img="img/Photoalbum/Piirsalu.jpg"
+                  data-caption="Piirsalu"
+                  data-back="Man darf sogar pferde Führen, unglaublich">
+            <div class="tape tape-top-left"></div>
+            <img src="img/Photoalbum/Piirsalu.jpg" alt="Piirsalu">
+            <span class="polaroid-title">19.9.2026</span>
+          </article>
+
+          <article class="polaroid polaroid-sm tilt-left"
+                  data-img="img/Photoalbum/eaux.jpg"
+                  data-caption="Piirsalu"
+                  data-back="Aber man word vor allem beim wasserservice benötigt">
+            <div class="tape tape-top"></div>
+            <img src="img/Photoalbum/eaux.jpg" alt="wasser">
+            <span class="polaroid-title">19.9.2026</span>
+          </article>
+        </div>
+
+        <div class="sticker stamp" style="bottom: 32px; left: 40px;">Horses</div>
+        <div class="sticker emoji" style="bottom: 30px; right: 40px;">🐎</div>
+        <span class="page-number">Seite 46</span>
+      </section>
+
+      <section class="album-page page-chapter" data-page="47">
+        <div class="page-texture"></div>
+        <div class="chapter-content">
+          <span class="chapter-number">KAPITEL XI</span>
+          <div class="chapter-line"></div>
+          <h2 class="chapter-title">Prag</h2>
+          <p class="chapter-desc">„Trotz Erasmus-Distanz: Hauptsache zusammen unterwegs.“</p>
+          <div class="chapter-badge">hin und wieder Treffen</div>
+        </div>
+        <span class="page-number">Kapitel XI</span>
+      </section>
+
+      <!-- SEITE 48: Prag -->
+      <section class="album-page page-triplet" data-page="48">
+        <div class="page-texture"></div>
+
+        <div class="triplet-col-right">
+          <article class="polaroid polaroid-sm tilt-right"
+                  data-img="img/Photoalbum/Prag_PDV.jpg"
+                  data-caption="Prag"
+                  data-back="Was ein Viewpoint">
+            <div class="tape tape-top"></div>
+            <img src="img/Photoalbum/Prag_PDV.jpg" alt="Prag">
+            <span class="polaroid-title">21.10.2026</span>
+          </article>
+
+          <article class="polaroid polaroid-sm tilt-left"
+                  data-img="img/Photoalbum/bisous.jpg"
+                  data-caption="Prag"
+                  data-back="Süssss">
+            <div class="tape tape-top-right"></div>
+            <img src="img/Photoalbum/bisous.jpg" alt="bisous">
+            <span class="polaroid-title">20.10.2026</span>
+          </article>
+        </div>
+
+        <div class="triplet-col-left">
+          <article class="polaroid polaroid-lg tilt-left"
+                  data-img="img/Photoalbum/Double_mirroir.jpg"
+                  data-caption="Prag"
+                  data-back="Was ein moment den man in einer story festhalten kann">
+            <div class="tape tape-top-left"></div>
+            <img src="img/Photoalbum/Double_mirroir.jpg" alt="Double_mirroir">
+            <span class="polaroid-title">20.10.2026</span>
+          </article>
+        </div>
+
+        <div class="sticker stamp" style="top: 30px; right: 40px;">Prag</div>
+        <div class="sticker emoji" style="bottom: 32px; left: 45px;">
+          <img src="https://flagcdn.com/cz.svg" width="22" alt="Flagge von Tschechien" style="vertical-align: middle;" />
+        </div>
+        <span class="page-number">Seite 48</span>
+      </section>
+
+      <section class="album-page page-chapter" data-page="49">
+        <div class="page-texture"></div>
+        <div class="chapter-content">
+          <span class="chapter-number">KAPITEL XII</span>
+          <div class="chapter-line"></div>
+          <h2 class="chapter-title">Leipzig & Dresden</h2>
+          <p class="chapter-desc">„Matching Pyjamas im Primark, Wellness-Kur und ausnahmsweise mal eine entspannte Wanderung.“</p>
+          <div class="chapter-badge">Und nochmal (In Leipzig & Dresden)</div>
+        </div>
+        <span class="page-number">Kapitel XII</span>
+      </section>
+
+      <!-- SEITE 50: Leipzig + Dresden -->
+      <section class="album-page" data-page="50">
+        <div class="page-texture"></div>
+
+        <article class="polaroid tilt-right" 
+                 data-img="img/Photoalbum/Leipzig.jpg"
+                 data-caption="Leipzig"
+                 data-back="Ein bisschen Quatsch machen im Primark, wenigstens findet man dort matching pijamas">
+          <div class="tape tape-top-right"></div>
+          <img src="img/Photoalbum/Leipzig.jpg" alt="Leipzig">
+          <span class="polaroid-title">12.11.2026</span>
+        </article>
+
+        <article class="polaroid tilt-left" 
+                 data-img="img/Photoalbum/Dresden.jpg"
+                 data-caption="Dresden"
+                 data-back="Sehr schicke stadt">
+          <div class="tape tape-top-left"></div>
+          <img src="img/Photoalbum/Dresden.jpg" alt="Dresden">
+          <span class="polaroid-title">13.11.2026</span>
+        </article>
+
+        <div class="sticker memo-note" style="bottom: 35px; right: 50px;">Leipzig + Dresden</div>
+        <div class="sticker emoji" style="top: 32px; left: 55px;">🤪</div>
+
+        <span class="page-number">Seite 50</span>
+      </section>
+
+      <!-- SEITE 51: Dresden + Leipzig -->
+      <section class="album-page" data-page="51">
+        <div class="page-texture"></div>
+
+        <article class="polaroid tilt-right" 
+                 data-img="img/Photoalbum/SPA.jpg"
+                 data-caption="Dresden"
+                 data-back="Pre geburtstagsgeschenk + Entspannte Kur">
+          <div class="tape tape-top"></div>
+          <img src="img/Photoalbum/SPA.jpg" alt="SPA">
+          <span class="polaroid-title">13.11.2026</span>
+        </article>
+
+        <article class="polaroid tilt-left" 
+                 data-img="img/Photoalbum/Bastei.jpg"
+                 data-caption="Rathen"
+                 data-back="Entspannte wanderung für ein mal">
+          <div class="tape tape-top-right"></div>
+          <img src="img/Photoalbum/Bastei.jpg" alt="Bastei">
+          <span class="polaroid-title">14.11.2026</span>
+        </article>
+
+        <div class="sticker memo-note" style="top: 32px; right: 50px;">Wellness</div>
+        <div class="sticker emoji" style="bottom: 35px; left: 55px;">🧖</div>
+
+        <span class="page-number">Seite 51</span>
+      </section>
+
+      <section class="album-page page-chapter" data-page="52">
+        <div class="page-texture"></div>
+        <div class="chapter-content">
+          <span class="chapter-number">KAPITEL XIII</span>
+          <div class="chapter-line"></div>
+          <h2 class="chapter-title">Geburtstags überraschung</h2>
+          <p class="chapter-desc">„Weggelasert, gefeiert und durch die Lichter von Metz spaziert.“</p>
+          <div class="chapter-badge">In SB</div>
+        </div>
+        <span class="page-number">Kapitel XIII</span>
+      </section>
+
+      <!-- SEITE 53: SB -->
+      <section class="album-page page-triplet" data-page="53">
+        <div class="page-texture"></div>
+
+        <div class="triplet-col-right">
+          <article class="polaroid polaroid-sm tilt-right"
+                  data-img="img/Photoalbum/laser.jpg"
+                  data-caption="SB"
+                  data-back="Leo wurde schön weggelasert">
+            <div class="tape tape-top-left"></div>
+            <img src="img/Photoalbum/laser.jpg" alt="geb">
+            <span class="polaroid-title">28.11.2026</span>
+          </article>
+
+          <article class="polaroid polaroid-sm tilt-left"
+                  data-img="img/Photoalbum/hausi.jpg"
+                  data-caption="SB"
+                  data-back="Kleine Party zum geburtstag">
+            <div class="tape tape-top"></div>
+            <img src="img/Photoalbum/hausi.jpg" alt="hausi">
+            <span class="polaroid-title">28.11.2026</span>
+          </article>
+        </div>
+
+        <div class="triplet-col-left">
+          <article class="polaroid polaroid-lg tilt-left"
+                  data-img="img/Photoalbum/lumiere.jpg"
+                  data-caption="Metz"
+                  data-back="Und der Chemin des lumieres wurde auch noch mal mitgenommen">
+            <div class="tape tape-top-right"></div>
+            <img src="img/Photoalbum/lumiere.jpg" alt="licht">
+            <span class="polaroid-title">29.11.2026</span>
+          </article>
+        </div>
+
+        <div class="sticker stamp" style="bottom: 32px; left: 40px;">Geburtstag</div>
+        <div class="sticker emoji" style="top: 28px; left: 46%;">🎁</div>
+
+        <span class="page-number">Seite 53</span>
+      </section>
+
+      <section class="album-page page-chapter" data-page="54">
+        <div class="page-texture"></div>
+        <div class="chapter-content">
+          <span class="chapter-number">KAPITEL XIV</span>
+          <div class="chapter-line"></div>
+          <h2 class="chapter-title">Und unsere Geschichte ist noch lange nicht fertig</h2>
+          <p class="chapter-desc">„365 Tage voller Chaos, Lachen und Abenteuer – und das war erst das erste Buch.“</p>
+          <div class="chapter-badge">Auf die nächsten Abenteuer</div>
+        </div>
+        <span class="page-number">Kapitel XIV</span>
+      </section>
+
+      <!-- SEITE 55: Ende -->
+      <section class="album-page" data-page="55">
+        <div class="page-texture"></div>
+
+        <article class="polaroid tilt-right" 
+                 data-img="img/Photoalbum/Fin_1.jpg"
+                 data-caption="Aux bout du monde"
+                 data-back="Je n'imagine pas une vie sans toi!">
+          <div class="tape tape-top-left"></div>
+          <img src="img/Photoalbum/Fin_1.jpg" alt="Fin_1">
+          <span class="polaroid-title">Indéfinit</span>
+        </article>
+
+        <article class="polaroid tilt-left" 
+                 data-img="img/Photoalbum/Fin_2.jpg"
+                 data-caption="Avec toi"
+                 data-back="Je t'aime tres fort!">
+          <div class="tape tape-top-right"></div>
+          <img src="img/Photoalbum/Fin_2.jpg" alt="Fin_2">
+          <span class="polaroid-title">Toujour</span>
+        </article>
+
+        <div class="sticker emoji" style="bottom: 25px; right: 45%;">♥️</div>
+        <div class="sticker emoji" style="bottom: 25px; left: 45%;">♥️</div>
+        <div class="sticker emoji" style="top: 25px; right: 45%;">♥️</div>
+        <div class="sticker emoji" style="top: 25px; left: 45%;">♥️</div>
+
+        <span class="page-number">Seite 55</span>
+      </section>
+
+      <!-- SEITE: JAHRES-WRAPPED (2x2 BENTO GRID) -->
+      <section class="album-page page-wrapped" data-page="56">
+        <div class="page-texture"></div>
+
+        <header class="wrapped-header">
+          <span class="wrapped-badge">2025 — 2026</span>
+          <h2>UNSER JAHR IN ZAHLEN & MOMENTEN</h2>
+        </header>
+
+        <div class="wrapped-grid">
+          
+          <!-- 1. SONG DES JAHRES (Mit optionalem Audio-Player) -->
+          <article class="wrapped-card card-song" id="wrapped-song-card">
+            <div class="card-tag">🎵 SONG DES JAHRES</div>
+            <div class="song-info">
+              <div class="vinyl-disc" id="vinyl-disc">💿</div>
+              <div>
+                <h3>Kao Tequila</h3>
+                <p class="sub-text">Um durch bosnien zu cruisen</p>
+              </div>
+            </div>
+            <button type="button" class="play-pill" id="song-play-btn">▶ Anhören</button>
+            <!-- Optional: eigene MP3-Datei hinterlegen -->
+            <audio id="wrapped-audio" src="img/Song/Kao_Tequila.mp3"></audio>
+          </article>
+
+          <!-- 2. RUNNING GAG / INSIDER (Klickbar zum Aufdecken) -->
+          <article class="wrapped-card card-insider" id="insider-card">
+            <div class="card-tag">😂 RUNNING GAG</div>
+            <blockquote class="insider-quote">„15 Minuten auf's Klo warten“</blockquote>
+            <p class="insider-context" id="insider-context">
+              Ich glaube den Kontext Braucht man nicht ...
+            </p>
+          </article>
+
+          <!-- 3. STATISTIK: STÄDTE-HUSTLE -->
+          <article class="wrapped-card card-stat">
+            <div class="card-tag">⚡ SPEEDRUN-STATISTIK</div>
+            <div class="big-stat">
+              <span class="stat-number">14</span>
+              <span class="stat-unit">Städte & Spots</span>
+            </div>
+            <p class="stat-desc">
+              <strong>Maximaler Hustle:</strong> Von morgens bis nachts durchgetaktet, alles mitgenommen, keine Sekunde verschwendet.
+            </p>
+          </article>
+
+          <!-- 4. KATEGORIE: COMFORT FOOD / RITUAL -->
+          <article class="wrapped-card card-highlight">
+            <div class="card-tag">🍝 UNSER RITUAL</div>
+            <h3> Essen </h3>
+            <p class="stat-desc">
+              Immer schön das all you can eat mitgenommen
+            </p>
+          </article>
+
+        </div>
+
+        <span class="page-number">Wrapped</span>
+      </section>
+
+      <!-- SEITE 57: PERSÖNLICHER BRIEF ZUM ABSCHLUSS -->
+      <section class="album-page page-letter" data-page="57">
+        <div class="page-texture"></div>
+
+        <article class="letter-sheet">
+          <div class="letter-header">
+            <span class="letter-date">15. Dezember 2026</span>
+            <span class="letter-stamp">💌 FÜR DICH</span>
+          </div>
+
+          <div class="letter-body">
+            <p class="letter-greeting">Salut,</p>
+            <p>
+              ein ganzes Jahr schon – und wenn ich mir diese ganzen Seiten anschaue,
+              merke ich erst, wie viel wir in den letzten zwölf Monaten zusammen erlebt haben.
+              Vom ersten Foto am Plan d'Eau über Portugal, unseren Roadtrip und Riga bis
+              hin zu unseren spontanen Trips während Erasmus.
+            </p>
+            <p>
+              Danke für all das Lachen, die langen Tage, dein Verständnis, deine Offenheit und vieles mehr.
+              Auch wenn wir mal wieder durchgetaktet durch irgendeine Stadt rennen, und dafür, dass jeder
+              noch so kleine Moment mit dir besonders wird.
+            </p>
+            <p>
+              Auf alles, was noch vor uns liegt.
+            </p>
+          </div>
+
+          <div class="letter-footer">
+            <span class="letter-signature">Je t'aime ♥</span>
+          </div>
+        </article>
+
+        <span class="page-number">Ende</span>
+      </section>
+
+    </main>
+
+    <button id="next-btn" class="nav-btn next-btn" aria-label="Nächste Seite">&#10095;</button>
+  </div>
+  <!-- Großansicht: 3D Flip-Modal -->
+  <dialog id="photo-modal">
+    <button class="close-btn" aria-label="Schließen">&times;</button>
+    <div class="flip-hint">Klicke auf das Foto, um es umzudrehen ↻</div>
+
+    <div class="card-3d-wrapper">
+      <div class="card-inner" id="modal-card">
+        <div class="card-face card-front">
+          <img id="modal-img" src="" alt="">
+          <p id="modal-front-title" class="front-title"></p>
+        </div>
+
+        <div class="card-face card-back">
+          <div class="postmark">PRIORITY POST</div>
+          <div class="postcard-content">
+            <p id="modal-back-text" class="handwritten-text"></p>
+          </div>
+          <div class="postcard-footer">Foto-Notizbuch</div>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
