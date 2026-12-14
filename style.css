@@ -901,5 +901,37 @@ body {
     font-size: 1.05rem;
     line-height: 1.55;
   }
+
+  /* Brief auf dem Handy sauber von oben scrollbar machen */
+  .album-page.page-letter {
+    justify-content: flex-start;
+    align-items: stretch;
+    padding: 1rem 0.9rem 2rem 0.9rem;
+    overflow-y: auto;
+  }
+
+  .letter-sheet {
+    padding: 1.2rem 1.1rem;
+    transform: none;
+    gap: 0.8rem;
+  }
+
+  .letter-header {
+    padding-bottom: 0.5rem;
+  }
+
+  .letter-greeting {
+    font-size: 1.15rem;
+  }
+
+  .letter-body {
+    font-size: 0.98rem;
+    line-height: 1.48;
+    gap: 0.65rem;
+  }
+
+  .letter-signature {
+    font-size: 1.25rem;
+  }
 }
 
