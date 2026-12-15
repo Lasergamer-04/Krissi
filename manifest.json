@@ -1,7 +1,7 @@
 {
   "name": "Unser Jahr – Erinnerungen",
   "short_name": "Unser Jahr",
-  "start_url": "./index.html?mode=widget",
+  "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#22201e",
   "theme_color": "#1e2528",
